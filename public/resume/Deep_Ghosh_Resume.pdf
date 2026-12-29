@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2530 >>
+stream
+BT /F1 24 Tf 1 0 0 1 60 740 Tm (Deep Ghosh) Tj ET
+BT /F1 13 Tf 1 0 0 1 60 715 Tm (Aspiring AI Engineer & Agentic AI Developer) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 698 Tm (Kolkata, West Bengal, India) Tj ET
+BT /F1 9 Tf 1 0 0 1 60 684 Tm (GitHub: github.com/DeepGhosh46  |  LeetCode: leetcode.com/u/Deep_Ghosh) Tj ET
+BT /F1 9 Tf 1 0 0 1 60 670 Tm (LinkedIn: linkedin.com/in/deep-ghosh-09b412356) Tj ET
+BT /F1 12 Tf 1 0 0 1 60 638 Tm (PROFILE) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 620 Tm (Aspiring AI Engineer and Agentic AI Developer passionate about software engineering,) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 606 Tm (intelligent applications, and solving real-world problems with technology.) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 592 Tm (Interests: AI Engineering, Agentic AI, LLM Applications, RAG Systems, Machine Learning,) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 578 Tm (Full-Stack Development, Software Engineering, DSA, and Intelligent Automation.) Tj ET
+BT /F1 12 Tf 1 0 0 1 60 544 Tm (EDUCATION) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 526 Tm (The Neotia University - B.Tech Computer Science and Engineering) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 512 Tm (Specialization: Artificial Intelligence & Machine Learning) Tj ET
+BT /F1 12 Tf 1 0 0 1 60 478 Tm (PROJECTS) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 460 Tm (HireCraft - AI Resume Intelligence Platform \(Prototype\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 60 446 Tm (AI resume analysis, skill extraction, missing-skill identification, and interview prep.) Tj ET
+BT /F1 9 Tf 1 0 0 1 60 432 Tm (Tech: Python, Flask, SQLAlchemy, HTML, CSS, LLM APIs.) Tj ET
+BT /F1 9 Tf 1 0 0 1 60 418 Tm (Repo: https://github.com/DeepGhosh46/HireCraft) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 396 Tm (ResearchMind - AI Research Intelligence System \(In Development\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 60 382 Tm (RAG-based research assistant with vector search and source citations.) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 360 Tm (AI Learning Tutor \(Planned\) & Smart Classroom Scheduler \(In Development\)) Tj ET
+BT /F1 12 Tf 1 0 0 1 60 326 Tm (SKILLS) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 308 Tm (Languages: Python, C++, SQL, JavaScript, TypeScript) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 294 Tm (AI/ML: Machine Learning, Deep Learning, ANNs, NLP, LLMs, RAG, Prompt Eng., Agentic AI) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 280 Tm (Frameworks: LangChain, Scikit-learn, Pandas, NumPy, FastAPI, Flask, Streamlit, React) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 266 Tm (Databases: MySQL, PostgreSQL, MongoDB, ChromaDB, Qdrant, SQLAlchemy) Tj ET
+BT /F1 10 Tf 1 0 0 1 60 252 Tm (Tools: Git, GitHub, Docker, VS Code, REST APIs) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2892
+%%EOF
